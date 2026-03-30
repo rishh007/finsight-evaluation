@@ -1,0 +1,58 @@
+query,expected_ticker,expected_company,expected_intent,must_contain
+"Show me NVIDIA (NVDA) stock chart",NVDA,NVIDIA,get_stock_data_and_chart,NVIDIA|NVDA|$
+"Show me Apple (AAPL) stock chart for last year",AAPL,Apple,get_stock_data_and_chart,Apple|AAPL|$
+"Plot Tesla (TSLA) stock graph",TSLA,Tesla,get_stock_data_and_chart,Tesla|TSLA|$
+"Graph Microsoft (MSFT) stock data",MSFT,Microsoft,get_stock_data_and_chart,Microsoft|MSFT|$
+"Plot Google (GOOGL) stock performance chart",GOOGL,Google,get_stock_data_and_chart,Google|GOOGL|$
+"Show Amazon (AMZN) stock chart",AMZN,Amazon,get_stock_data_and_chart,Amazon|AMZN|$
+"Plot Meta (META) stock for 2 years",META,Meta,get_stock_data_and_chart,Meta|META|$
+"Graph Salesforce (CRM) stock chart",CRM,Salesforce,get_stock_data_and_chart,Salesforce|CRM|$
+"Show Netflix (NFLX) stock chart",NFLX,Netflix,get_stock_data_and_chart,Netflix|NFLX|$
+"Plot AMD stock chart",AMD,AMD,get_stock_data_and_chart,AMD|$
+"Recent news about NVIDIA (NVDA)",NVDA,NVIDIA,get_financial_news,NVIDIA|NVDA
+"Latest Tesla (TSLA) headlines",TSLA,Tesla,get_financial_news,Tesla|TSLA
+"Apple (AAPL) earnings news",AAPL,Apple,get_financial_news,Apple|AAPL
+"Microsoft (MSFT) recent articles",MSFT,Microsoft,get_financial_news,Microsoft|MSFT
+"Google (GOOGL) news today",GOOGL,Google,get_financial_news,Google|GOOGL
+"Amazon (AMZN) latest developments",AMZN,Amazon,get_financial_news,Amazon|AMZN
+"Meta (META) press releases",META,Meta,get_financial_news,Meta|META
+"Salesforce (CRM) market updates",CRM,Salesforce,get_financial_news,Salesforce|CRM
+"Netflix (NFLX) subscriber news",NFLX,Netflix,get_financial_news,Netflix|NFLX
+"AMD product announcements",AMD,AMD,get_financial_news,AMD
+"What are NVIDIA's (NVDA) risk factors in their 10-K?",NVDA,NVIDIA,get_sec_filing_section,NVIDIA|10-K
+"Show me Apple's (AAPL) Item 1A from their 10-K",AAPL,Apple,get_sec_filing_section,Apple|10-K
+"Tesla (TSLA) business description in 10-K",TSLA,Tesla,get_sec_filing_section,Tesla|10-K
+"Extract Microsoft (MSFT) MD&A section",MSFT,Microsoft,get_sec_filing_section,Microsoft|10-K
+"Google (GOOGL) 10-K risk factors",GOOGL,Google,get_sec_filing_section,Google|10-K
+"Amazon (AMZN) 10-K Item 1",AMZN,Amazon,get_sec_filing_section,Amazon|10-K
+"Meta (META) 10-K risks section",META,Meta,get_sec_filing_section,Meta|10-K
+"Salesforce (CRM) risks in latest 10-K filing",CRM,Salesforce,get_sec_filing_section,Salesforce|10-K
+"Netflix (NFLX) competition risks in 10-K",NFLX,Netflix,get_sec_filing_section,Netflix|10-K
+"AMD 10-K risk factors",AMD,AMD,get_sec_filing_section,AMD|10-K
+"How does NVIDIA (NVDA) describe their AI strategy?",NVDA,NVIDIA,rag_filing_lookup,NVIDIA
+"What is Apple's (AAPL) cloud technology approach?",AAPL,Apple,rag_filing_lookup,Apple
+"Tesla's (TSLA) view on battery technology",TSLA,Tesla,rag_filing_lookup,Tesla
+"Microsoft (MSFT) cloud computing strategy",MSFT,Microsoft,rag_filing_lookup,Microsoft
+"Google's (GOOGL) AI competitive position",GOOGL,Google,rag_filing_lookup,Google
+"Amazon's (AMZN) e-commerce growth plans",AMZN,Amazon,rag_filing_lookup,Amazon
+"Meta's (META) metaverse investments",META,Meta,rag_filing_lookup,Meta
+"Salesforce (CRM) customer retention strategy",CRM,Salesforce,rag_filing_lookup,Salesforce
+"Netflix (NFLX) content strategy",NFLX,Netflix,rag_filing_lookup,Netflix
+"AMD semiconductor manufacturing approach",AMD,AMD,rag_filing_lookup,AMD
+"Generate full analyst report for NVIDIA (NVDA)",NVDA,NVIDIA,get_report,NVIDIA|risks|performance|news
+"Create comprehensive report for Apple (AAPL)",AAPL,Apple,get_report,Apple|risks|performance|news
+"Analyst report for Tesla (TSLA)",TSLA,Tesla,get_report,Tesla|risks|news
+"Full analysis for Microsoft (MSFT)",MSFT,Microsoft,get_report,Microsoft|risks|performance
+"Generate report for Google (GOOGL)",GOOGL,Google,get_report,Google|risks|news
+"Comprehensive analysis for Amazon (AMZN)",AMZN,Amazon,get_report,Amazon|risks|performance
+"Create report for Meta (META)",META,Meta,get_report,Meta|risks
+"Analyst report for Salesforce (CRM)",CRM,Salesforce,get_report,Salesforce|risks|news
+"Full report for Netflix (NFLX)",NFLX,Netflix,get_report,Netflix|performance
+"Generate AMD analysis report",AMD,AMD,get_report,AMD|risks
+"Hello",,,greeting_help,
+"Hi there",,,greeting_help,
+"Hey what can you do?",,,greeting_help,
+"Thanks for your help",,,greeting_help,
+"What's the weather today?",,,non_financial_query,
+"Tell me a joke",,,non_financial_query,
+"How to cook pasta?",,,non_financial_query,

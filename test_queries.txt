@@ -1,0 +1,32 @@
+Query: "What is NVIDIA's (NVDA) current stock price?"
+Expected Ticker: NVDA
+Expected Company: NVIDIA
+Expected Intent: get_stock_data_and_chart
+Expected Response Must Contain: ["NVIDIA", "NVDA", "$", "875"]
+
+Query: Show me Apple (AAPL) stock chart for last year
+Expected Ticker: AAPL
+Expected Company: Apple
+Expected Intent: get_stock_data_and_chart
+Expected Response Must Contain: ["Apple", "AAPL", "$", "875"]
+
+Query: Recent news about Tesla (TSLA)
+Expected Ticker: TSLA
+Expected Company: Tesla
+Expected Intent: get_financial_news
+Expected Response Must Contain: ["Tesla", "TSLA", "news", "2"]
+
+Query: What are Microsoft's (MSFT) risk factors in their 10-K?
+Expected Ticker: MSFT
+Expected Company: Microsoft
+Expected Intent: get_sec_filing_section
+Expected Response Must Contain: ["Microsoft", "MSFT", "10-K", "risk"]
+
+Query: Generate a report for Salesforce (CRM)
+Expected Ticker: CRM
+Expected Company: Salesforce
+Expected Intent: curate_report
+Expected Response Must Contain: ["Salesforce", "CRM", "report", ("risks", "performance", "news")]
+
+
+
